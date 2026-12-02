@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Theme and Night Mode</title>
+<style>
+body {
+  background: #f0f4ff;
+  color: #222222;
+  text-align: center;
+  font-family: Verdana;
+  transition: 0.5s;
+}
+h2 {
+  animation: bounce 3s infinite alternate;
+}
+@keyframes bounce {
+  from {
+transform: translateY(0);
+  }
+  to {
+transform: translateY(15px);
+  }
+}
+.dark {
+  background: #111133;
+  color: #ffeb3b;
+}
+</style>
+</head>
+<body>
+<h2>Advanced CSS</h2>
+<p>Welcome to Night Mode!</p>
+<button onclick="document.body.classList.toggle('dark')">
+  Switch Theme
+</button>
+
+</body>
+</html>

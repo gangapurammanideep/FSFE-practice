@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Greenfield Admissions</title>
+<meta charset="UTF-8">
+</head>
+<body>
+<header>
+<h2>Greenfield Admissions</h2>
+<nav>
+<a href="#">Courses</a> |
+<a href="#">Register Online</a> |
+<a href="#">Check Status</a>
+</nav>
+</header>
+<main>
+<h2>Online Enrollment Application</h2>
+<p>All fields marked * are mandatory.</p>
+<form>
+<fieldset>
+<legend>Applicant Details</legend>
+<label for="name">Applicant Name *</label>
+<input type="text" id="name" required>
+<br><br>
+<label for="email">Email ID *</label>
+<input type="email" id="email" required>
+<br><br>
+<label for="mobile">Phone Number *</label>
+<input type="tel" id="mobile" required>
+</fieldset>
+<br>
+<fieldset>
+<legend>Course Preferences</legend>
+<label for="course">Choose Course *</label>
+<select id="course" required>
+<option value="">Select Course</option>
+<option>B.Sc</option>
+<option>B.Com</option>
+<option>MCA</option>
+<option>M.Tech</option>
+</select>
+<br><br>
+<label for="marks">Marks Percentage *</label>
+<input type="number" id="marks" min="0" max="100" required>
+<br><br>
+<label for="file">Upload Certificate *</label>
+<input type="file" id="file" accept=".pdf,.jpg,.jpeg" required>
+</fieldset>
+<br>
+<button type="submit">Send Application</button>
+</form>
+</main>
+<footer>
+<p>© 2026 Central Admissions Department</p>
+<p>Greenfield Admissions Portal</p>
+</footer>
+</body>
+</html>
